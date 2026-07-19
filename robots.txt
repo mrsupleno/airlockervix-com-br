@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://safelocker.com.br/sitemap.xml
+Sitemap: https://airlockervix.com.br/sitemap.xml
