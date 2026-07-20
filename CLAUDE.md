@@ -7,4 +7,6 @@
 - Publicar deste repo: `bash /root/link-flow/scripts/publish-site.sh /root/projects/airlockervix-com-br "msg"`
 - Blog: pasta `blog/<slug>/index.html` + `sitemap.xml` + índice `blog/index.html`
 - NAP ES: (27) 3190-1960 — Vila Velha, Vitória e Serra. Não misturar MS neste site.
+- Email institucional mantido: `contato@safelocker.com.br`.
+- Rodapé canônico: `Blog AirLocker - SafeLocker` e `© 2026 AirLocker - SafeLocker - Todos os direitos reservados`.
 - Instruções completas: `/root/link-flow/CLAUDE.md` e `docs/blog-estatico.md`
